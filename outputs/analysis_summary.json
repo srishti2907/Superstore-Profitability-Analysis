@@ -1,0 +1,14 @@
+{
+  "train_rows": 7988,
+  "test_rows": 2006,
+  "nested_f": 228.65694210682608,
+  "nested_p": 2.750457828572393e-97,
+  "slopes_10pp": {
+    "Furniture": -35.694636641714176,
+    "Office Supplies": -11.660025866515468,
+    "Technology": -88.29790500167965
+  },
+  "sales": 2297200.8603,
+  "profit": 286397.0217,
+  "loss_lines": 1871
+}

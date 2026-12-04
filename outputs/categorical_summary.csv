@@ -1,0 +1,12 @@
+variable,unique,mode,mode_count
+Ship Mode,4,Standard Class,5968
+Segment,3,Consumer,5191
+Country,1,United States,9994
+City,531,New York City,915
+State,49,California,2001
+Postal Code,631,10035,263
+Region,4,West,3203
+Category,3,Office Supplies,6026
+Sub-Category,17,Binders,1523
+Product Name,1850,Staple envelope,48
+Product ID,1862,OFF-PA-10001970,19

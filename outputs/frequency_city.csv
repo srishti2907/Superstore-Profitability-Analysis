@@ -1,0 +1,532 @@
+City,count
+New York City,915
+Los Angeles,747
+Philadelphia,537
+San Francisco,510
+Seattle,428
+Houston,377
+Chicago,314
+Columbus,222
+San Diego,170
+Springfield,163
+Dallas,157
+Jacksonville,125
+Detroit,115
+Newark,95
+Richmond,90
+Jackson,82
+Columbia,81
+Aurora,68
+Phoenix,63
+Long Beach,61
+Arlington,60
+San Antonio,59
+Louisville,57
+Miami,57
+Rochester,53
+Charlotte,52
+Henderson,51
+Lakewood,49
+Lancaster,46
+Milwaukee,45
+Fairfield,45
+Denver,44
+Lawrence,44
+Baltimore,43
+Pasadena,42
+San Jose,42
+Cleveland,42
+Fayetteville,41
+Salem,40
+Austin,39
+Atlanta,39
+Franklin,37
+Wilmington,36
+Tampa,36
+Huntsville,36
+Decatur,35
+Tucson,32
+Toledo,32
+Providence,31
+Lafayette,31
+Concord,31
+Oceanside,30
+Memphis,30
+Clinton,29
+Troy,29
+Nashville,29
+Omaha,28
+Mesa,28
+Anaheim,27
+Fort Worth,27
+Oakland,26
+Roseville,26
+Fresno,26
+Tulsa,26
+Burlington,25
+Colorado Springs,25
+Portland,24
+Auburn,24
+Knoxville,24
+Little Rock,24
+Smyrna,24
+Oklahoma City,23
+Minneapolis,23
+Glendale,23
+Peoria,23
+Indianapolis,23
+Raleigh,22
+Everett,22
+Lakeland,22
+Florence,21
+Akron,21
+Monroe,21
+Quincy,20
+Marion,20
+Paterson,20
+Des Moines,19
+Dover,19
+Mcallen,19
+El Paso,19
+Roswell,18
+Hialeah,18
+Chesapeake,18
+Tallahassee,17
+Westminster,17
+Cincinnati,17
+Alexandria,16
+North Las Vegas,16
+Redlands,16
+Brentwood,16
+Virginia Beach,16
+Chester,16
+Cranston,16
+Lowell,16
+Inglewood,16
+Bakersfield,16
+Fort Lauderdale,15
+Carrollton,15
+Bloomington,15
+Lakeville,15
+Plano,15
+Gilbert,15
+Yonkers,15
+Pembroke Pines,14
+Sandy Springs,14
+Riverside,14
+Dublin,14
+Edmonds,14
+Saint Petersburg,14
+Santa Ana,14
+Albuquerque,14
+Las Vegas,13
+Westland,13
+Kent,13
+Tempe,13
+Sacramento,13
+Bristol,13
+Laredo,13
+Trenton,13
+Greensboro,13
+Plainfield,13
+Grand Prairie,13
+Newport News,12
+Midland,12
+Johnson City,12
+Scottsdale,12
+Skokie,11
+Redmond,11
+Murfreesboro,11
+Manchester,11
+Carlsbad,11
+Hempstead,11
+Costa Mesa,11
+Chico,11
+Plantation,11
+Jonesboro,11
+Hollywood,11
+Rockford,11
+Orlando,11
+Hampton,11
+Mobile,11
+Meriden,11
+Waterbury,11
+Madison,10
+Belleville,10
+Amarillo,10
+Watertown,10
+Parma,10
+Provo,10
+Freeport,10
+Chattanooga,10
+Bowling Green,10
+Moreno Valley,10
+Suffolk,10
+Montgomery,10
+La Porte,10
+Waynesboro,10
+Boynton Beach,10
+Washington,10
+Thornton,10
+Buffalo,10
+Saint Charles,10
+Oxnard,9
+Greenville,9
+Medina,9
+New Rochelle,9
+Sioux Falls,9
+Orem,9
+Durham,9
+Middletown,9
+Hattiesburg,9
+Lorain,9
+Superior,9
+Apple Valley,9
+San Bernardino,9
+Kenosha,9
+Fremont,8
+Eagan,8
+Vineland,8
+Pueblo,8
+Irving,8
+Salinas,8
+Utica,8
+Santa Barbara,8
+Great Falls,8
+Tigard,8
+Perth Amboy,8
+Salt Lake City,8
+Parker,8
+Redondo Beach,8
+Corpus Christi,8
+Georgetown,8
+Athens,8
+Mount Vernon,8
+Miramar,8
+Lansing,8
+Coral Springs,8
+Naperville,8
+Harrisonburg,7
+Wichita,7
+Brownsville,7
+Pocatello,7
+Grand Rapids,7
+Apopka,7
+Pleasant Grove,7
+Asheville,7
+Chandler,7
+Wheeling,7
+Southaven,7
+Marietta,7
+Highland Park,7
+Spokane,7
+Revere,7
+Round Rock,7
+Morristown,7
+Fort Collins,7
+Clarksville,7
+Danville,7
+Fargo,7
+Pomona,7
+Allentown,7
+Passaic,6
+Mentor,6
+Avondale,6
+League City,6
+Rome,6
+Des Plaines,6
+Santa Clara,6
+Wilson,6
+Pasco,6
+Leominster,6
+Lubbock,6
+Stockton,6
+Sunnyvale,6
+Hackensack,6
+Lake Forest,6
+Huntington Beach,6
+Eau Claire,6
+South Bend,6
+Overland Park,6
+Bossier City,6
+Milford,6
+Waco,6
+Bolingbrook,6
+Orange,6
+Vallejo,6
+Dearborn Heights,6
+Cary,6
+Cambridge,6
+Westfield,6
+Eugene,6
+Saginaw,6
+Bryan,6
+Bellevue,6
+Macon,6
+Port Arthur,6
+Beaumont,5
+Hendersonville,5
+Encinitas,5
+Olympia,5
+Broken Arrow,5
+La Crosse,5
+Murray,5
+Logan,5
+Bedford,5
+Carol Stream,5
+Odessa,5
+New Bedford,5
+Deltona,5
+Garden City,5
+Camarillo,5
+Thousand Oaks,5
+Palm Coast,5
+Rockville,5
+Tyler,5
+Gresham,5
+Reading,5
+Vancouver,5
+Mission Viejo,5
+Bethlehem,5
+Ann Arbor,5
+Olathe,5
+Broomfield,5
+Dearborn,5
+Harlingen,5
+York,5
+Bangor,5
+Warwick,5
+Mesquite,5
+Saint Louis,5
+Woodstock,5
+West Jordan,5
+East Orange,5
+New Albany,4
+Sheboygan,4
+Andover,4
+Morgan Hill,4
+Hillsboro,4
+San Marcos,4
+Noblesville,4
+Meridian,4
+Pharr,4
+Maple Grove,4
+Laguna Niguel,4
+Temecula,4
+Visalia,4
+Rancho Cucamonga,4
+Muskogee,4
+Allen,4
+San Angelo,4
+Hot Springs,4
+Hoover,4
+Haltom City,4
+Coppell,4
+Medford,4
+Elmhurst,4
+Torrance,4
+Daytona Beach,4
+Lawton,4
+Wausau,4
+Yuma,4
+Lewiston,4
+Gastonia,4
+Green Bay,4
+Evanston,4
+Reno,4
+Boise,4
+Woonsocket,4
+Greenwood,4
+Covington,4
+Garland,4
+Norwich,4
+Tamarac,4
+Loveland,4
+Hesperia,4
+Hamilton,4
+Arvada,4
+Pompano Beach,3
+Farmington,3
+San Gabriel,3
+Escondido,3
+Lincoln Park,3
+Bellingham,3
+Las Cruces,3
+Bayonne,3
+Boca Raton,3
+Manteca,3
+College Station,3
+Delray Beach,3
+Renton,3
+Mason,3
+Oswego,3
+Helena,3
+Woodbury,3
+Draper,3
+Taylor,3
+Canton,3
+Holland,3
+Longview,3
+Beverly,3
+Lebanon,3
+Caldwell,3
+Saint Cloud,3
+Edinburg,3
+Oak Park,3
+Park Ridge,3
+The Colony,3
+Cuyahoga Falls,3
+Gulfport,3
+Urbandale,3
+Woodland,3
+Dubuque,3
+Thomasville,3
+Niagara Falls,3
+Homestead,3
+Sierra Vista,3
+Port Saint Lucie,3
+Chula Vista,3
+Texas City,3
+West Palm Beach,3
+Sparks,3
+Malden,3
+East Point,3
+Modesto,3
+Burbank,3
+Longmont,3
+Lake Charles,3
+Sterling Heights,3
+Pearland,3
+Appleton,2
+Santa Fe,2
+Bridgeton,2
+Charlottesville,2
+Grapevine,2
+Lodi,2
+Rio Rancho,2
+San Clemente,2
+Coon Rapids,2
+Nashua,2
+El Cajon,2
+Kenner,2
+Owensboro,2
+Edmond,2
+Independence,2
+Frankfort,2
+Buffalo Grove,2
+La Mesa,2
+Kirkwood,2
+Tuscaloosa,2
+Lehi,2
+North Miami,2
+West Allis,2
+Elkhart,2
+Cottage Grove,2
+Clovis,2
+Cedar Hill,2
+Bullhead City,2
+Gaithersburg,2
+Altoona,2
+Texarkana,2
+Gladstone,2
+Marysville,2
+Summerville,2
+New Castle,2
+Coachella,2
+Frisco,2
+Jamestown,2
+Coral Gables,2
+Marlborough,2
+Mansfield,2
+Greeley,2
+North Charleston,2
+Mishawaka,2
+Englewood,2
+Pine Bluff,2
+Laurel,2
+Saint Paul,2
+Richardson,2
+Sanford,2
+Shelton,2
+Rapid City,2
+Clifton,2
+Twin Falls,2
+Moorhead,2
+Bozeman,2
+Mount Pleasant,2
+Warner Robins,2
+Norman,2
+Royal Oak,2
+Hickory,2
+Grove City,2
+New Brunswick,2
+Hagerstown,1
+Holyoke,1
+Danbury,1
+Aberdeen,1
+Orland Park,1
+Davis,1
+Pico Rivera,1
+Conroe,1
+Tinley Park,1
+San Mateo,1
+Yucaipa,1
+Cedar Rapids,1
+Billings,1
+Missouri City,1
+Missoula,1
+Keller,1
+Port Orange,1
+Vacaville,1
+Waukesha,1
+Ontario,1
+Ormond Beach,1
+Littleton,1
+La Quinta,1
+Kissimmee,1
+Atlantic City,1
+Elyria,1
+Romeoville,1
+Melbourne,1
+Rock Hill,1
+Manhattan,1
+Baytown,1
+Champaign,1
+Antioch,1
+Saint Peters,1
+Deer Park,1
+Iowa City,1
+Jefferson City,1
+Murrieta,1
+Rochester Hills,1
+Lindenhurst,1
+Pensacola,1
+Linden,1
+Citrus Heights,1
+Lake Elsinore,1
+Portage,1
+Margate,1
+Grand Island,1
+Rogers,1
+Layton,1
+Cheyenne,1
+Conway,1
+Redding,1
+Jupiter,1
+Norfolk,1
+Chapel Hill,1
+Whittier,1
+Waterloo,1
+Glenview,1
+Redwood City,1
+Bartlett,1
+Santa Maria,1
+Palatine,1
+Commerce City,1
+Abilene,1
+Goldsboro,1
+Montebello,1
+Normal,1
+Arlington Heights,1
+Springdale,1
+San Luis Obispo,1

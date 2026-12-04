@@ -1,0 +1,4 @@
+segment,customers,orders,customers_without_orders
+Consumer,409,2586,0
+Corporate,236,1514,0
+Home Office,148,909,0

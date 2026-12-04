@@ -1,0 +1,39 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                 Profit   R-squared:                       0.349
+Model:                            OLS   Adj. R-squared:                  0.348
+Method:                 Least Squares   F-statistic:                     328.7
+Date:                Fri, 04 Dec 2026   Prob (F-statistic):               0.00
+Time:                        18:02:44   Log-Likelihood:                -53487.
+No. Observations:                7988   AIC:                         1.070e+05
+Df Residuals:                    7974   BIC:                         1.071e+05
+Df Model:                          13                                         
+Covariance Type:            nonrobust                                         
+======================================================================================================================================
+                                                                         coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                              2.8786      9.755      0.295      0.768     -16.245      22.002
+C(Category, Treatment(reference="Furniture"))[T.Office Supplies]      59.9889      5.615     10.683      0.000      48.982      70.996
+C(Category, Treatment(reference="Furniture"))[T.Technology]           38.3558      7.065      5.429      0.000      24.507      52.204
+C(Segment, Treatment(reference="Consumer"))[T.Corporate]               1.5903      5.011      0.317      0.751      -8.233      11.413
+C(Segment, Treatment(reference="Consumer"))[T.Home Office]             4.3964      6.075      0.724      0.469      -7.512      16.305
+C(Region, Treatment(reference="Central"))[T.East]                    -14.9576      6.232     -2.400      0.016     -27.175      -2.741
+C(Region, Treatment(reference="Central"))[T.South]                   -18.8654      7.184     -2.626      0.009     -32.948      -4.783
+C(Region, Treatment(reference="Central"))[T.West]                    -18.2238      6.198     -2.940      0.003     -30.373      -6.075
+C(Ship_Mode, Treatment(reference="First Class"))[T.Same Day]          -5.3217     11.115     -0.479      0.632     -27.109      16.466
+C(Ship_Mode, Treatment(reference="First Class"))[T.Second Class]      -9.3346      7.559     -1.235      0.217     -24.152       5.483
+C(Ship_Mode, Treatment(reference="First Class"))[T.Standard Class]    -3.3139      6.325     -0.524      0.600     -15.712       9.084
+Sales                                                                  0.2308      0.004     59.609      0.000       0.223       0.238
+Quantity                                                              -4.9167      1.009     -4.873      0.000      -6.894      -2.939
+Discount                                                            -225.8763     10.926    -20.674      0.000    -247.293    -204.459
+==============================================================================
+Omnibus:                    13604.496   Durbin-Watson:                   2.003
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):         70957593.951
+Skew:                         -10.952   Prob(JB):                         0.00
+Kurtosis:                     464.208   Cond. No.                     4.20e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 4.2e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

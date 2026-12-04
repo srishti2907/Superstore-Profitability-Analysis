@@ -1,0 +1,10 @@
+category,discount_band,lines,avg_profit,profit
+Furniture,High (>20%),542,-100.51,-54477.76
+Furniture,Low (0–20%],743,19.91,14795.95
+Furniture,None,836,69.54,58133.08
+Office Supplies,High (>20%),680,-69.32,-47140.14
+Office Supplies,Low (0–20%],2217,17.65,39124.83
+Office Supplies,None,3129,41.71,130506.11
+Technology,High (>20%),171,-197.42,-33758.16
+Technology,Low (0–20%],843,55.59,46864.69
+Technology,None,833,158.88,132348.42

@@ -1,0 +1,41 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                 Profit   R-squared:                       0.384
+Model:                            OLS   Adj. R-squared:                  0.383
+Method:                 Least Squares   F-statistic:                     331.6
+Date:                Fri, 04 Dec 2026   Prob (F-statistic):               0.00
+Time:                        18:02:44   Log-Likelihood:                -53265.
+No. Observations:                7988   AIC:                         1.066e+05
+Df Residuals:                    7972   BIC:                         1.067e+05
+Df Model:                          15                                         
+Covariance Type:            nonrobust                                         
+=============================================================================================================================================
+                                                                                coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                    23.1404     10.542      2.195      0.028       2.475      43.806
+C(Category, Treatment(reference="Furniture"))[T.Office Supplies]             20.8031      7.279      2.858      0.004       6.534      35.073
+C(Category, Treatment(reference="Furniture"))[T.Technology]                 102.8432      9.435     10.900      0.000      84.348     121.338
+C(Segment, Treatment(reference="Consumer"))[T.Corporate]                      0.3425      4.874      0.070      0.944      -9.212       9.897
+C(Segment, Treatment(reference="Consumer"))[T.Home Office]                    3.4924      5.909      0.591      0.554      -8.090      15.075
+C(Region, Treatment(reference="Central"))[T.East]                            -9.6341      6.092     -1.582      0.114     -21.575       2.307
+C(Region, Treatment(reference="Central"))[T.South]                          -20.1698      7.019     -2.874      0.004     -33.928      -6.411
+C(Region, Treatment(reference="Central"))[T.West]                           -11.4575      6.058     -1.891      0.059     -23.332       0.417
+C(Ship_Mode, Treatment(reference="First Class"))[T.Same Day]                 -2.6742     10.811     -0.247      0.805     -23.866      18.518
+C(Ship_Mode, Treatment(reference="First Class"))[T.Second Class]             -6.5184      7.353     -0.886      0.375     -20.933       7.896
+C(Ship_Mode, Treatment(reference="First Class"))[T.Standard Class]           -3.2359      6.152     -0.526      0.599     -15.296       8.824
+Sales                                                                         0.2333      0.004     61.910      0.000       0.226       0.241
+Quantity                                                                     -5.4576      0.982     -5.560      0.000      -7.382      -3.533
+Discount                                                                   -356.9464     25.726    -13.875      0.000    -407.375    -306.518
+Discount:C(Category, Treatment(reference="Furniture"))[T.Office Supplies]   240.3461     28.135      8.542      0.000     185.193     295.499
+Discount:C(Category, Treatment(reference="Furniture"))[T.Technology]       -526.0327     43.580    -12.071      0.000    -611.460    -440.605
+==============================================================================
+Omnibus:                    13209.226   Durbin-Watson:                   1.989
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):         62101977.140
+Skew:                         -10.282   Prob(JB):                         0.00
+Kurtosis:                     434.466   Cond. No.                     1.55e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.55e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.

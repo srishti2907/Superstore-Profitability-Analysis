@@ -1,0 +1,18 @@
+query,skill,business_question,file_line,interpretation
+Q01,"SELECT, ORDER BY, LIMIT",Highest-value lines,sql/queries.sql:2,"Largest sales line ($22,638.48) lost $1,811.08; revenue alone is insufficient."
+Q02,"WHERE, AND",High-discount losses,sql/queries.sql:5,"Largest high-discount loss was $6,599.98 at 70% discount."
+Q03,"OR, IN, JOIN",Selected categories or regions,sql/queries.sql:8,"Central Office Supplies contributes 1,422 lines in the selected set; volume is not profit."
+Q04,BETWEEN,Mid-range discounts,sql/queries.sql:11,"At 20% discount, mean profit is $24.70; at 30% it is -$45.68."
+Q05,LIKE,Chair product search,sql/queries.sql:14,Chair-name matches include Chairs (575 lines) and Furnishings (126).
+Q06,"IS NULL, COALESCE",Missing-value check,sql/queries.sql:17,"No profit values are missing; checked profit reconciles to $286,397.02."
+Q07,CASE WHEN,Profit status,sql/queries.sql:20,"1,871 loss lines cost $156,131.29, offset by $442,528.31 from positive lines."
+Q08,"COUNT, SUM, AVG, MIN, MAX",Overall financial performance,sql/queries.sql:23,"Total sales $2,297,200.86; profit $286,397.02; average line profit $28.66."
+Q09,"GROUP BY, ROUND",Profitability by category,sql/queries.sql:26,"Technology earns $145,454.95; Furniture margin is only 2.49%."
+Q10,HAVING,Positive-profit subcategories,sql/queries.sql:29,"Copiers lead positive-profit subcategories at $55,617.82."
+Q11,INNER JOIN,Customer segment performance,sql/queries.sql:32,"Consumer leads with $134,119.21 profit across 409 customers; group size matters."
+Q12,LEFT JOIN,Customer order coverage,sql/queries.sql:35,No customers lack orders because customers were derived from observed transactions; not proof of retention.
+Q13,"strftime, GROUP BY",Monthly performance,sql/queries.sql:38,48 monthly summaries cover 2014–2017; monitor monthly profit alongside sales.
+Q14,"JOIN, CASE, GROUP BY",Discount and category profitability,sql/queries.sql:41,Furniture above 20% discount averaged -$100.51 per line; review category-specific discount policies.
+Q15,"JOIN, GROUP BY, export",SQL-to-Python regional margin,sql/queries.sql:44,West leads regional margin at 14.94%; the result is passed to Python.
+Q16,"DISTINCT, ORDER BY",Product category and subcategory combinations,sql/queries.sql:48,17 distinct category/subcategory pairs support a consistent reporting hierarchy.
+Q17,"Calculated expressions, aliases, ROUND",Revenue per unit and margin on large lines,sql/queries.sql:51,Unit revenue and margin distinguish selling value from profitability.

@@ -1,0 +1,104 @@
+[
+  [
+    1,
+    "Highest-value lines",
+    "SELECT, ORDER BY, LIMIT",
+    2
+  ],
+  [
+    2,
+    "High-discount losses",
+    "WHERE, AND",
+    5
+  ],
+  [
+    3,
+    "Selected categories or regions",
+    "OR, IN, JOIN",
+    8
+  ],
+  [
+    4,
+    "Mid-range discounts",
+    "BETWEEN",
+    11
+  ],
+  [
+    5,
+    "Chair product search",
+    "LIKE",
+    14
+  ],
+  [
+    6,
+    "Missing-value check",
+    "IS NULL, COALESCE",
+    17
+  ],
+  [
+    7,
+    "Profit status",
+    "CASE WHEN",
+    20
+  ],
+  [
+    8,
+    "Overall financial performance",
+    "COUNT, SUM, AVG, MIN, MAX",
+    23
+  ],
+  [
+    9,
+    "Profitability by category",
+    "GROUP BY, ROUND",
+    26
+  ],
+  [
+    10,
+    "Positive-profit subcategories",
+    "HAVING",
+    29
+  ],
+  [
+    11,
+    "Customer segment performance",
+    "INNER JOIN",
+    32
+  ],
+  [
+    12,
+    "Customer order coverage",
+    "LEFT JOIN",
+    35
+  ],
+  [
+    13,
+    "Monthly performance",
+    "strftime, GROUP BY",
+    38
+  ],
+  [
+    14,
+    "Discount and category profitability",
+    "JOIN, CASE, GROUP BY",
+    41
+  ],
+  [
+    15,
+    "SQL-to-Python regional margin",
+    "JOIN, GROUP BY, export",
+    44
+  ],
+  [
+    16,
+    "Product category and subcategory combinations",
+    "DISTINCT, ORDER BY",
+    48
+  ],
+  [
+    17,
+    "Revenue per unit and margin on large lines",
+    "Calculated expressions, aliases, ROUND",
+    51
+  ]
+]

@@ -1,0 +1,22 @@
+variable,type,role,business_relevance
+Row ID,Identifier,Key,Unique order-line identifier
+Order ID,Identifier,Key / split group,Links order lines to orders
+Order Date,Date,Context,Order timing and trends
+Ship Date,Date,Context,Shipping timing
+Ship Mode,Categorical,Predictor,Delivery method
+Customer ID,Identifier,Key,Links customers to orders
+Customer Name,Text,Excluded,Not needed; avoid public exposure
+Segment,Categorical,Predictor,Customer market segment
+Country,Categorical,Context,US market only
+City,Categorical,Context,Local market
+State,Categorical,Context,State-level geography
+Postal Code,Identifier,Context,"Postal area, not a measurement"
+Region,Categorical,Predictor,Regional markets
+Product ID,Identifier,Key component,Product identifier; not uniquely tied to one name
+Category,Categorical,Predictor / interaction,Broad product group
+Sub-Category,Categorical,Context,Detailed product group
+Product Name,Text,Key component,"Product description, disambiguates ID"
+Sales,Numeric USD,Predictor,Realized transaction revenue
+Quantity,Numeric count,Predictor,Units purchased
+Discount,Numeric fraction,Predictor / interaction,Discount intensity (0.20 = 20%)
+Profit,Numeric USD,Outcome,Line-level reported profit
